@@ -1,0 +1,15 @@
+{
+  "dependencies": {
+    "ws": "^8.18.0"
+  },
+  "description": "DispatchDesk \u2014 a Twilio Conversation Relay voice agent that books home-service jobs over a live phone call and texts the confirmation.",
+  "license": "MIT",
+  "name": "dispatchdesk-voice-agent",
+  "scripts": {
+    "demo": "node src/demo.js",
+    "start": "node src/server.js",
+    "test": "node --test tests/brain.test.js"
+  },
+  "type": "module",
+  "version": "1.0.0"
+}
